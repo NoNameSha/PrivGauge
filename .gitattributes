@@ -1,0 +1,2 @@
+# Keep Unix line endings so that the scripts run and the checksums match.
+* text=auto eol=lf

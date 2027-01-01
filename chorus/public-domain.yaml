@@ -1,0 +1,20 @@
+---
+databases:
+- database: "hr"
+  dialect: "postgresql"
+  namespace: "public"
+  tables:
+  - table: "emp"
+    columns:
+    - name: "emp_id"
+      maxFreq: 1
+    - name: "manager_id"
+      maxFreq: 100
+    - name: "dept"
+      maxFreq: 100
+      domainSet: "departments.dept_id"
+  - table: "departments"
+    isPublic: true
+    columns:
+    - name: "dept_id"
+      maxFreq: 1

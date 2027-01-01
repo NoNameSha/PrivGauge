@@ -1,0 +1,8 @@
+# CPython 3.11 on Linux. Install in a dedicated server environment.
+numpy==2.4.6
+scipy==1.17.1
+pandas==3.1.2
+opendp==0.16.0
+openpyxl==3.1.5
+duckdb==2.0.1
+matplotlib==3.11.2

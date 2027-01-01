@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Compiled code
+*.so
+*.o
+*.class
+*.jar
+
+# Datasets and generated outputs
+*.parquet
+*.zip
+*.xlsx
+/tlc/results/
+/tlc/timing/summary/
+
+# System files
+.DS_Store
+Thumbs.db

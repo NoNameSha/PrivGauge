@@ -1,0 +1,24 @@
+---
+databases:
+- database: "audit"
+  dialect: "hive"
+  namespace: "public"
+  tables:
+  - table: "trips"
+    approxRowCount: 6912
+    columns:
+    - name: "slot"
+      maxFreq: 1
+    - name: "pickup_key"
+      maxFreq: 6912
+    - name: "dropoff_key"
+      maxFreq: 6912
+    - name: "time_bin"
+      maxFreq: 6912
+      canRelease: true
+      domainSet: "bins.label"
+  - table: "bins"
+    isPublic: true
+    columns:
+    - name: "label"
+      maxFreq: 1

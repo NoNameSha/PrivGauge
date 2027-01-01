@@ -1,0 +1,13 @@
+# Optional local pair comparisons. See REPRODUCE.md for the three source checkouts.
+-r requirements.txt
+numba==0.68.1
+llvmlite==0.50.0
+scikit-learn==1.9.1
+dill==0.4.1
+joblib==1.6.0
+torch==2.15.0
+tensorboard==2.22.0
+tqdm==4.70.1
+etils==1.15.0
+absl-py==2.5.1
+PyYAML==6.0.4
